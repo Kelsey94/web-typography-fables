@@ -1,0 +1,319 @@
+:root{
+  background-color: rgb(243, 239, 234);
+  font-size: 100%;
+}
+
+h2{
+
+  margin-bottom: 1rem;
+}
+
+body {
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.6;
+  color: #333333;
+}
+
+article p{
+  margin-top: 0;
+}
+
+article.container{
+  margin: 8rem auto;
+}
+
+.fable-body{
+  margin-top: 0rem;
+  column-count: 1;
+}
+
+.fable-body-2col {
+  margin: 0rem 6rem;
+  column-count: 2;
+}
+
+.fable-body-narrow {
+  margin: 0 12rem;
+  column-count: 1;
+}
+
+.flex-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  width: 70%;
+  background-color: #ffffff;
+  margin: 6rem auto;
+  padding: 2rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.vertical {
+  writing-mode: vertical-rl;
+  font-size: 2.6rem;
+  letter-spacing: 0.3rem;
+  line-height: 0;
+  margin-top: 2.8rem;
+}
+
+.vertical-position-adjust {
+  writing-mode: vertical-rl;
+  position: absolute;
+  top: 3.3rem;
+  right: 4rem;
+  text-orientation: upright;
+  font-size: 2.1rem;
+  letter-spacing: 0.1rem;
+  font-weight: 400;
+  line-height: 0.1;
+}
+
+.position-relative {
+  position: relative;
+}
+
+.smaller {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.big-title {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 0rem;
+}
+
+.pt-3{
+  padding-top: 3rem;
+}
+
+.px-1{
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.mt-0{
+  margin-top: 0rem;
+}
+
+.italic {
+  font-style: italic;
+}
+
+.align-top {
+  vertical-align: top;
+}
+
+.align-right {
+  text-align: right;
+}
+
+.align-left {
+  text-align: left;
+}
+
+.align-center {
+  text-align: center;
+}
+
+.underline {
+  text-decoration: underline;
+}
+
+.line-height-tight {
+  line-height: 0.7;
+}
+
+.letter-spacing-wide {
+  letter-spacing: 0.15rem;
+}
+
+.drop-cap {
+  float: left;
+  font-size: 75px;
+  line-height: 50px;
+  padding-top: 4px;
+  padding-right: 8px;
+  padding-left: 3px;
+}
+
+/*Colors*/
+.dark-red {
+  color: #8B0000;
+}
+
+.bg-dark {
+  background-color: #333333;
+  color: #ffffff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+}
+
+.bg-warm {
+  background-color: #ffe0a8;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.text-warm {
+  color: #754701;
+}
+
+.text-green{
+  color: rgb(39, 88, 10)
+}
+
+/*Fonts*/
+.trade-winds{
+  font-family: "Trade Winds", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+}
+.commissioner{
+  font-family: "Commissioner", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  text-align: left;
+
+}
+.commissioner-bold {
+  font-family: "Commissioner", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  line-height: 1.6;
+  letter-spacing: 0.1rem;
+  text-align: left;
+}
+.bahiana {
+  font-family: "Bahiana", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1;
+  font-size: 4rem;
+}
+
+.astloch {
+  font-family: "Astloch", system-ui;
+  font-weight: 600;
+  font-style: normal;
+  line-height: 1;
+  font-size: 5rem;
+  letter-spacing: 2px;
+}
+
+.astloch-light {
+  font-family: "Astloch", system-ui;
+  font-weight: 500;
+  font-style: normal;
+  line-height: 1.5;
+  font-size: 2rem;
+}
+
+.special-elite {
+  font-family: "Special Elite", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.alike-angular {
+  font-family: "Alike Angular", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.kablammo {
+  font-family: "Kablammo", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 5rem;
+  line-height: 0.7;
+}
+
+.zen-loop-regular {
+  font-family: "Zen Loop", cursive;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 1.6rem;
+  text-align: center;
+  line-height: 1.2;
+}
+
+/*Med-Large Screen*/
+@media (max-width: 1440px) {
+  .container {
+    width: 80%;
+    padding: 1.5rem;
+  }
+
+  .fable-body-2col {
+    margin: 0rem 3rem;
+    column-count: 1;
+  }
+
+  .fable-body-narrow {
+    margin: 0 6rem 2rem;
+    column-count: 1;
+  }
+
+  .big-title {
+    font-size: 2.5rem;
+  }
+
+  .kablammo {
+    font-size: 4rem;
+  }
+}
+
+/*Mobile*/
+@media (max-width: 840px) {
+  .container {
+    width: 90%;
+    padding: 1rem;
+    margin: 3rem auto;
+  }
+
+  .fable-body-2col {
+    margin: 0rem 1rem;
+    column-count: 1;
+  }
+
+  .fable-body-narrow {
+    margin: 0 2rem 2rem;
+    column-count: 1;
+  }
+
+  .big-title {
+    font-size: 1.6rem;
+  }
+
+  .kablammo {
+    font-size: 4rem;
+  }
+
+  .bahiana {
+    font-size: 3.6rem;
+  }
+
+  .vertical {
+    font-size: 2rem;
+    margin-top: 1.5rem;
+  }
+
+  .vertical-position-adjust {
+  top: 0.5rem;
+  right: 0.1rem;
+  font-size: 1.5rem;  
+  }
+
+  .astloch {
+    font-size: 3.5rem;
+  }
+
+ body .article{
+   margin: 5rem 0;
+ }  
+
+}
